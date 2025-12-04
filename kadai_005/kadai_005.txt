@@ -1,0 +1,44 @@
+PS C:\Users\tommy> cd git-basic-kadai
+PS C:\Users\tommy\git-basic-kadai> git init
+Initialized empty Git repository in C:/Users/tommy/git-basic-kadai/.git/
+PS C:\Users\tommy\git-basic-kadai> cd git_challenge                            
+PS C:\Users\tommy\git-basic-kadai\git_challenge> echo "こんにちは、世界！" >> hello_world.txt
+PS C:\Users\tommy\git-basic-kadai\git_challenge> cd ..    
+PS C:\Users\tommy\git-basic-kadai> git add .
+PS C:\Users\tommy\git-basic-kadai> git commit -u "初回コミット"
+error: pathspec '初回コミット' did not match any file(s) known to git
+PS C:\Users\tommy\git-basic-kadai> git commit -m "初回コミット"  
+[main (root-commit) 722cd4f] 初回コミット
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 git_challenge/hello_world.txt
+PS C:\Users\tommy\git-basic-kadai> cd git_challenge
+PS C:\Users\tommy\git-basic-kadai\git_challenge> echo "Hello , world!" >> hello_world.txt    
+PS C:\Users\tommy\git-basic-kadai\git_challenge> cd ..
+PS C:\Users\tommy\git-basic-kadai> git add .
+PS C:\Users\tommy\git-basic-kadai> git commit -m "2回目のコミット"
+[main 61de65c] 2回目のコミット
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\tommy\git-basic-kadai> git remote add origin https://github.com/TOMOhero246ra/git-basic-kadai.git
+PS C:\Users\tommy\git-basic-kadai> git push -u origin main
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (8/8), 674 bytes | 224.00 KiB/s, done.
+Total 8 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/TOMOhero246ra/git-basic-kadai.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+PS C:\Users\tommy\git-basic-kadai> git log
+commit 61de65cd57ad68bddd7e5edd11b55d20394d9f39 (HEAD -> main, origin/main)
+Author: TOMOhrero246ra <tommyvolrickver@gmail.com>
+Date:   Thu Dec 4 20:39:32 2025 +0900
+
+    2回目のコミット
+
+commit 722cd4f51587b00e0473212bc2ec93ad3b644888
+Author: TOMOhrero246ra <tommyvolrickver@gmail.com>
+Date:   Thu Dec 4 20:37:24 2025 +0900
+
+    初回コミット
+PS C:\Users\tommy\git-basic-kadai> 
